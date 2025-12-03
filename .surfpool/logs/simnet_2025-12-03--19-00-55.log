@@ -1,0 +1,22 @@
+[2025-12-03--19-00-55 INFO actix_server::builder] starting 5 workers
+[2025-12-03--19-00-55 INFO actix_server::server] Tokio runtime found; starting in existing Tokio runtime
+[2025-12-03--19-00-55 INFO actix_server::server] starting service: "actix-web-service-127.0.0.1:18488", workers: 5, listening on: 127.0.0.1:18488
+[2025-12-03--19-00-55 INFO parity_ws] Listening for new connections on 127.0.0.1:8900.
+[2025-12-03--19-00-56 INFO txtx::svm::deploy_program] [Recovery Instructions] - An ephemeral authority account will be created and funded to write to the buffer account.
+[2025-12-03--19-00-56 INFO txtx::svm::deploy_program] [Recovery Instructions] - Please save the following information in case the deployment fails and the account needs to be recovered:
+[2025-12-03--19-00-56 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority public key: 5G4JiGFqeKw1iZMT1erWRZGx4WXXoPs3PbAfpRym5R7d
+[2025-12-03--19-00-56 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority secret key: [89, 175, 176, 223, 195, 193, 17, 250, 176, 51, 74, 195, 57, 106, 192, 74, 24, 131, 141, 143, 153, 99, 70, 33, 49, 173, 162, 10, 252, 63, 52, 181, 63, 74, 50, 125, 250, 22, 206, 181, 91, 163, 161, 109, 109, 60, 38, 66, 90, 73, 232, 125, 139, 96, 139, 50, 88, 9, 130, 187, 127, 232, 202, 192]
+[2025-12-03--19-00-56 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:58899.
+[2025-12-03--19-00-56 INFO actix_web::middleware::logger] 127.0.0.1 "GET /config HTTP/1.1" 200 166 "http://127.0.0.1:18488/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" 0.000198
+[2025-12-03--19-00-56 INFO txtx::svm::deploy_program] Account Created - Ephemeral authority account created and funded to write to buffer
+[2025-12-03--19-00-56 INFO txtx::svm::deploy_program] [Recovery Instructions] - Creating program buffer account at pubkey AS9TgvEgf94nuLgYqYE2SxzmyBPBC5XunWd1gLB3Mt4Z
+[2025-12-03--19-00-57 INFO txtx::svm::deploy_program] Account Created - Program buffer account created
+[2025-12-03--19-00-58 INFO txtx::svm::deploy_program] Buffer Ready - Writing to buffer account is complete
+[2025-12-03--19-00-59 INFO txtx::svm::deploy_program] Program Created - Program 5tQrjq6c9WPz1wtYtLjFJXYNwZQn6G3yknpvmaammsDT has been deployed
+[2025-12-03--19-01-00 INFO txtx::svm::deploy_program] Complete - Ephemeral authority account closed and leftover funds returned to payer
+[2025-12-03--19-21-53 INFO actix_server::worker] shutting down idle worker
+[2025-12-03--19-21-53 INFO actix_server::worker] shutting down idle worker
+[2025-12-03--19-21-53 INFO actix_server::accept] accept thread stopped
+[2025-12-03--19-21-53 INFO actix_server::worker] shutting down idle worker
+[2025-12-03--19-21-53 INFO actix_server::worker] shutting down idle worker
+[2025-12-03--19-21-53 INFO actix_server::worker] shutting down idle worker
