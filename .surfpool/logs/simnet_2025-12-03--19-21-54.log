@@ -5,3 +5,29 @@
 [2025-12-03--19-21-55 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:61492.
 [2025-12-03--19-21-55 INFO actix_web::middleware::logger] 127.0.0.1 "GET /config HTTP/1.1" 200 166 "http://127.0.0.1:18488/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" 0.000224
 [2025-12-03--19-21-56 INFO txtx::svm::deploy_program] Program Created - Program 5tQrjq6c9WPz1wtYtLjFJXYNwZQn6G3yknpvmaammsDT has been deployed
+[2025-12-03--19-55-45 ERROR litesvm] Program account 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG is not executable.
+[2025-12-03--19-55-45 ERROR litesvm] Program account 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG is not executable.
+[2025-12-03--19-56-07 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:64711.
+[2025-12-03--19-59-34 INFO txtx::svm::deploy_program] Program Upgraded - Program 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG has been upgraded
+[2025-12-03--19-59-34 INFO txtx::svm::deploy_program] Program Upgraded - Program 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG has been upgraded
+[2025-12-03--19-59-34 INFO txtx::svm::deploy_program] Program Upgraded - Program 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG has been upgraded
+[2025-12-03--19-59-44 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:65095.
+[2025-12-03--20-00-50 INFO txtx::svm::deploy_program] Program Upgraded - Program 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG has been upgraded
+[2025-12-03--20-00-50 INFO txtx::svm::deploy_program] Program Upgraded - Program 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG has been upgraded
+[2025-12-03--20-00-50 INFO txtx::svm::deploy_program] Program Upgraded - Program 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG has been upgraded
+[2025-12-03--20-01-00 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:65377.
+[2025-12-03--20-03-30 INFO txtx::svm::deploy_program] Program Upgraded - Program 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG has been upgraded
+[2025-12-03--20-03-30 INFO txtx::svm::deploy_program] Program Upgraded - Program 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG has been upgraded
+[2025-12-03--20-03-30 INFO txtx::svm::deploy_program] Program Upgraded - Program 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG has been upgraded
+[2025-12-03--20-03-38 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:49354.
+[2025-12-03--20-22-02 INFO txtx::svm::deploy_program] Program Upgraded - Program 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG has been upgraded
+[2025-12-03--20-22-02 INFO txtx::svm::deploy_program] Program Upgraded - Program 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG has been upgraded
+[2025-12-03--20-22-02 INFO txtx::svm::deploy_program] Program Upgraded - Program 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG has been upgraded
+[2025-12-03--20-22-10 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:51086.
+[2025-12-03--20-24-15 INFO txtx::svm::deploy_program] Program Upgraded - Program 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG has been upgraded
+[2025-12-03--20-24-15 INFO txtx::svm::deploy_program] Program Upgraded - Program 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG has been upgraded
+[2025-12-03--20-24-15 INFO txtx::svm::deploy_program] Program Upgraded - Program 7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG has been upgraded
+[2025-12-03--20-24-19 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:51440.
+[2025-12-03--20-24-31 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:51626.
+[2025-12-03--20-33-51 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:52520.
+[2025-12-03--20-34-04 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:52550.

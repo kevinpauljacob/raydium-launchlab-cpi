@@ -6,7 +6,7 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-raydium_launchlab_cpi = "5tQrjq6c9WPz1wtYtLjFJXYNwZQn6G3yknpvmaammsDT"
+raydium_launchlab_cpi = "7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG"
 
 [registry]
 url = "https://api.apr.dev"

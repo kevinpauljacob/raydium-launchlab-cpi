@@ -1,7 +1,7 @@
 import * as anchor from "@coral-xyz/anchor";
 import { Program } from "@coral-xyz/anchor";
 import { RaydiumLaunchlabCpi } from "../target/types/raydium_launchlab_cpi";
-import { Keypair, PublicKey } from "@solana/web3.js";
+import { Keypair, PublicKey, ComputeBudgetProgram } from "@solana/web3.js";
 import { config } from "dotenv";
 import bs58 from "bs58";
 import BN from "bn.js";
@@ -9,6 +9,7 @@ import BN from "bn.js";
 config({ path: "./tests/.env" });
 
 const USER_POOL_COUNT_SEED = "user_pool_count";
+const BASE_MINT_SEED = "base_mint";
 
 describe("raydium-launchlab-cpi", () => {
   // Configure the client to use the local cluster (Surfpool).
@@ -86,6 +87,18 @@ describe("raydium-launchlab-cpi", () => {
 
   it("Create Pool", async () => {
     const poolCount = await getUserPoolCount(user); // Now returns 0 if not exists
+    console.log("Current pool count for user:", poolCount.toString());
+    // Derive base_mint PDA
+    const [baseMint] = PublicKey.findProgramAddressSync(
+      [
+        Buffer.from(BASE_MINT_SEED),
+        user.toBuffer(),
+        poolCount.toArrayLike(Buffer, "le", 8),
+      ],
+      program.programId
+    );
+
+    console.log("Creating pool with baseMint:", baseMint.toBase58());
 
     const args = {
       name: "Test Token",
@@ -95,12 +108,19 @@ describe("raydium-launchlab-cpi", () => {
       poolCount,
     };
 
+    const computeUnitIx = ComputeBudgetProgram.setComputeUnitLimit({
+      units: 500_000,
+    });
+
     const tx = await program.methods
       .createPool(args)
       .accountsPartial({
         payer: user,
         creator: user,
       })
+      .preInstructions([
+        computeUnitIx, // Request 500k CUs (adjust if needed)
+      ])
       .signers([userKeypair])
       .rpc();
 

@@ -61,15 +61,16 @@ pub struct CreatePoolV1<'info> {
     )]
     pub user_pool_count: Account<'info, UserPoolCount>,
     /// Base mint as PDA of this program
+    /// CHECK: raydium program checks
     #[account(
         mut,
         seeds = [seeds::BASE_MINT_SEED, payer.key().as_ref(), args.pool_count.to_le_bytes().as_ref()],  // Use args.pool_count
         bump,
-        mint::decimals = args.decimals,
-        mint::authority = authority,
-        mint::token_program = base_token_program,
+        // mint::decimals = args.decimals,
+        // mint::authority = authority,
+        // mint::token_program = base_token_program,
     )]
-    pub base_mint: Box<InterfaceAccount<'info, Mint>>,
+    pub base_mint: UncheckedAccount<'info>,
     /// PDA state PDA (seeded; now after baseMint)
     /// CHECK: raydium program checks
     #[account(
@@ -202,18 +203,28 @@ pub fn create_pool_handler<'info>(
 
     let amm_fee_on = AmmCreatorFeeOn::QuoteToken;
 
-    initialize_v2(  // Call initialize_v2 with 4 args + CpiContext
-        CpiContext::new(
+    // Use new_with_signer for PDA signing
+    let payer = ctx.accounts.payer.key();
+    let base_mint_bump = ctx.bumps.base_mint;
+    let signer_seeds = &[
+        seeds::BASE_MINT_SEED,
+        payer.as_ref(),
+        &args.pool_count.to_le_bytes(),
+        &[base_mint_bump],
+    ];
+
+    initialize_v2(
+        CpiContext::new_with_signer(
             ctx.accounts.launchpad_program.to_account_info(),
             cpi_accounts,
+            &[signer_seeds],  // Provide signer seeds for the PDA
         ),
         base_mint_param,
         curve_params,
         vesting_params,
-        amm_fee_on, 
+        amm_fee_on,
     )?;
 
-    // Increment pool count for the user
     ctx.accounts.user_pool_count.count += 1;
 
     Ok(())

@@ -8,7 +8,7 @@ pub mod constants;
 pub mod state;
 pub mod error;
 
-declare_id!("5tQrjq6c9WPz1wtYtLjFJXYNwZQn6G3yknpvmaammsDT");
+declare_id!("7wvUqZXZhoPzTi6H9UvT6S1tzuxeoY3Cee4coxb7uEAG");
 declare_program!(raydium_launchpad);
 
 #[program]
