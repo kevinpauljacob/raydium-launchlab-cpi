@@ -7,6 +7,18 @@ addon "svm" {
     network_id = input.network_id
 }
 
+action "fund_sol_and_usdc" "svm::setup_surfnet" {
+    set_account {
+        public_key = signer.payer.address
+        lamports = 10 * 1000000000
+    }
+    set_token_account {
+        public_key = signer.payer.address
+        token = "usdc"
+        amount = 1000000
+    }
+}
+
 action "deploy_raydium_launchlab_cpi" "svm::deploy_program" {
     description = "Deploy raydium_launchlab_cpi program"
     program = svm::get_program_from_anchor_project("raydium_launchlab_cpi") 
